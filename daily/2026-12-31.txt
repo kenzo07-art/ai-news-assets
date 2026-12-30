@@ -1,0 +1,35 @@
+【AIニュースダイジェスト】2026年12月31日（木）
+集計対象期間：2026-12-24 〜 2026-12-31
+
+■今日の要点
+- Ant Group が 560B パラメータ・1M トークン文脈のオープン多モード MoE「Ling-3.3-flash」を MIT ライセンスで公開し、中国勢のオープンモデル存在感がさらに増した。
+- デジタル庁「源内」でエージェントチャットが対話型を利用回数で上回り、PFN の PLaMo 翻訳の庁内導入も始動。行政 AI が実運用段階に移行した。
+- 日経 225 で AI エージェント本番運用は 18 社にとどまる一方、別調査では成果物の 8 割が人手修正。PoC の次は運用設計と検収プロセスの整備が差を生む。
+
+── 世界のAIニュース (1件) ──
+  ★★★ Ant Group、オープン多モード MoE「Ling-3.3-flash」を MIT ライセンスで公開
+    TechNode / 2026-12-26
+    https://technode.com/2026/12/28/ant-group-open-sources-ling-3-3-flash-with-million-token-context-window/
+
+── 日本のAIニュース (2件) ──
+  ★★★ 政府 AI 基盤「源内」、エージェント利用が対話型を上回り、PLaMo 翻訳の庁内導入が始動
+    デジタル庁 / 2026-12-25
+    https://www.digital.go.jp/news/b27d1af7-c231-4ab3-ad78-fc5408d44504
+  ★★☆ 2026 年の AI 主要 3 社の振り返り（OpenAI・Anthropic・Google）
+    ITmedia AI+ / 2026-12-28
+    https://www.itmedia.co.jp/aiplus/article/2612/28/2000004429/
+
+── 国内企業のAI活用事例 (2件) ──
+  ★★★ 日経 225 社のうち AI エージェント本番運用は 18 社、社内生成 AI は 149 社で確認
+    ITmedia エンタープライズ / 2026-12-25
+    https://www.itmedia.co.jp/enterprise/articles/2612/25/news038.html
+  ★★☆ AI エージェントの成果物、8 割が「人が手直し」――クラウドエース調査
+    ITmedia エンタープライズ / 2026-12-28
+    https://www.itmedia.co.jp/enterprise/articles/2612/28/news015.html
+
+── フィジカルAIニュース (1件) ──
+  ★★☆ 2026 年、フィジカル AI はロボット・自動車・工場で現場実装の段階に到達（年末総括）
+    DeepLearning.AI The Batch / 2026-12-28
+    https://www.deeplearning.ai/the-batch/ai-met-the-physical-world-2026-in-robotics-cars-and-factories-worldwide/
+
+※このメールは毎朝7時に自動生成されています。
